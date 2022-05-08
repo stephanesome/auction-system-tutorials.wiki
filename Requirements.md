@@ -1,0 +1,2 @@
+# Overview
+The objective of the project is to develop an Online Auction application. An online auction is a subcategory of  e-commerce systems; systems that enable buyers and suppliers of products and services to conduct business-to-business transactions in a virtual marketplace. It allows sellers to offer items for sale and buyers to bid to purchase the items offered. The highest bidder at the end of an auction period is chosen as the auction winner and performs an exchange with the seller.
