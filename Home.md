@@ -1,1 +1,1 @@
-Welcome to the auction-system-tutorials wiki!
+This Wiki provides documentation for the Online Auction Project.
