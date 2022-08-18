@@ -89,3 +89,42 @@ ___
 **Postcondition:** New bid added to the selected auction and Buyer
 
 ___
+
+## Sign In
+**Actor:** User   
+**Precondition:** Registered User is not signed in  
+**Steps**  
+1. User supplies a username and password  for signing-in
+2. System presents the user’s account information – including pending payment information, all the user’s currently open auctions (Seller) and provide access to account management functions 
+3. System logs a successful login attempt
+
+**Alternatives**  
+*A1.* Occurs at step 1. If the entered username/password doesn't match a registered user  
+  1. The System notifies the user of the wrong username/password entry.
+  2. The System logs a failed login attempt
+
+**Postcondition:** Registered User is signed in
+
+___
+
+## Sign Out
+**Actor:** Registered  User   
+**Precondition:** Registered User is signed in  
+**Steps**  
+  1. User selects to sign-out
+  2. System logs the user out
+
+___
+
+## Browse Auction Catalog
+**Actor:** User  
+**Precondition:** System Main page is shown  
+**Steps**  
+1. User specifies a search category
+2. System displays all current auctions matching the search criteria
+
+**Alternatives**  
+*A1.* Occurs at Step 1. If no search category is provided  
+  1. System displays all current auctions 
+
+**Postcondition:** Auctions are being displayed
