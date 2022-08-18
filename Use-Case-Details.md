@@ -33,15 +33,28 @@ ___
 **Actor:** Registered User  
 **Precondition:**  Registered User is signed in (see the Sign In use case)   
 **Steps**  
-    1. Registered user selects to deactivate their account
-    2. System asks to confirm the deactivation
-    3. User confirms the deactivation
-    4. System sends an e-mail notifying the User of the account deactivation
+1. Registered user selects to deactivate their account
+2. System asks to confirm the deactivation
+3. User confirms the deactivation
+4. System sends an e-mail notifying the User of the account deactivation
 
 **Alternatives**  
 *A1.* Occurs at Step 1. If there are any auctions in progress for the account, or the User has any pending payments  
-    1. System notifies the User that the account cannot be deactivated
+1. System notifies the User that the account cannot be deactivated
 
 **Postcondition:** User account was deactivated 
+
+___
+
+## Create Auction
+**Actor:** Seller
+**Precondition:** Seller is signed in and Seller doesn't have any pending payment   
+**Steps**
+1. Seller selects to create an auction
+2. System asks for auction information and optional credit card information
+3. Seller submits information
+4. System adds new auction to Seller's list of active auctions  
+
+**Postcondition:** A new auction is added to the Seller's auctions
 
 ___
