@@ -12,7 +12,7 @@ ___
 
 ## Update Account 
 **Actor:** Registered User  
-**Precondition:** Registered User is signed in (see the Sign In use case)  
+**Precondition:** Registered User is signed in (see the [Sign In](https://github.com/stephanesome/auction-system-tutorials/wiki/Use-Case-Details#sign-in) use case)  
 **Steps**  
 1. User selects to update  the information maintained in their account
 1. System presents the existing information in an updatable form
