@@ -26,3 +26,22 @@ ___
   3. System updates User's account
 
 **Postcondition:** New activated User Account is added
+
+___
+
+## Deactivate  Account
+**Actor:** Registered User  
+**Precondition:**  Registered User is signed in (see the Sign In use case)   
+**Steps**  
+    1. Registered user selects to deactivate their account
+    2. System asks to confirm the deactivation
+    3. User confirms the deactivation
+    4. System sends an e-mail notifying the User of the account deactivation
+
+**Alternatives**  
+*A1.* Occurs at Step 1. If there are any auctions in progress for the account, or the User has any pending payments  
+    1. System notifies the User that the account cannot be deactivated
+
+**Postcondition:** User account was deactivated 
+
+___
