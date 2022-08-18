@@ -58,3 +58,22 @@ ___
 **Postcondition:** A new auction is added to the Seller's auctions
 
 ___
+
+## Close Auction
+**Actor:** Internally initiated 
+**Precondition:** Auction end time is reached
+**Steps**
+1. System marks the auction as closed
+2. System submits a payment request to the Credit Processor to  collects the transaction fee from the Seller's account
+3. System sends an e-mail notifying the Buyer that is the auction winner
+4. System sends an e-mail notifying the Seller that the auction has been closed 
+
+**Alternatives**  
+*A1.* Occurs at step 1.  After marking the auction as closed, if no bids have been posted for this auction
+1. System sends an e-mail notifying the Seller  that the auction has been closed, but that there were no bids posted for it
+
+*A2.* Occurs at step 1. After the system marks the auction as closed, if the system is unable to collect the transaction fee from the Seller's credit card account (for example, the Credit Processor  Service  responds to the request with a message such as "insufficient credit")
+1. System adds a pending payment notice to the Seller's account
+2. The system sends an e-mail notifying  the Seller that the transaction fee could not be collected
+
+___
