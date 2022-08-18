@@ -47,8 +47,8 @@ ___
 ___
 
 ## Create Auction
-**Actor:** Seller
-**Precondition:** Seller is signed in and Seller doesn't have any pending payment   
+**Actor:** Seller  
+**Precondition:** Seller is signed in and Seller doesn't have any pending payment     
 **Steps**
 1. Seller selects to create an auction
 2. System asks for auction information and optional credit card information
@@ -60,8 +60,8 @@ ___
 ___
 
 ## Close Auction
-**Actor:** Internally initiated 
-**Precondition:** Auction end time is reached
+**Actor:** Internally initiated  
+**Precondition:** Auction end time is reached  
 **Steps**
 1. System marks the auction as closed
 2. System submits a payment request to the Credit Processor to  collects the transaction fee from the Seller's account
@@ -75,5 +75,17 @@ ___
 *A2.* Occurs at step 1. After the system marks the auction as closed, if the system is unable to collect the transaction fee from the Seller's credit card account (for example, the Credit Processor  Service  responds to the request with a message such as "insufficient credit")
 1. System adds a pending payment notice to the Seller's account
 2. The system sends an e-mail notifying  the Seller that the transaction fee could not be collected
+
+___
+
+## Place Bid
+**Actor:** Buyer  
+**Precondition:** Buyer is signed in, has no pending payment and is browsing the auction catalog  
+**Steps**  
+1. Buyer selects and auction item
+2. Buyer specifies bid information and places a bid on the selected auction 
+3. System creates a bid for the auction and adds the bid to the buyer’s list of bids
+
+**Postcondition:** New bid added to the selected auction and Buyer
 
 ___
