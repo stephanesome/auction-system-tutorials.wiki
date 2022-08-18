@@ -31,7 +31,7 @@ ___
 
 ## Deactivate  Account
 **Actor:** Registered User  
-**Precondition:**  Registered User is signed in (see the Sign In use case)   
+**Precondition:**  Registered User is signed in (see the [Sign In](https://github.com/stephanesome/auction-system-tutorials/wiki/Use-Case-Details#sign-in) use case)   
 **Steps**  
 1. Registered user selects to deactivate their account
 2. System asks to confirm the deactivation
